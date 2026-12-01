@@ -1,21 +1,36 @@
 # Elisa Rocha
 
-> Designer e líder de times de design em São Paulo, Brasil. 26 anos de experiência em agências de publicidade (São Paulo e Barcelona), cofundadora da Kola (2011–2019) e, desde 2023, design de produtos de IA para a saúde. Hoje atua como consultora em projetos de transformação digital. Fala português, espanhol e inglês.
+> Design Leader em São Paulo, Brasil. Usa o design para encontrar o valor que já existe no negócio e lidera pessoas para transformá-lo em resultado. Atuando desde 2000, em português, espanhol e inglês, no Brasil, na América Latina e em projetos globais.
 
-Foco: liderança e gestão de times de design, design de produto e de serviço, pesquisa e discovery, produtos de IA para a saúde. Os clientes dos cases aparecem anonimizados.
+## Trajetória
 
-## Páginas
+- 2026 – presente: consultora de UX e transformação digital na Publicis / Leo Burnett (São Paulo).
+- 2023 – 2026: Design Lead em produtos de IA para a saúde, na Osigu, na NeuralMed e na Oncologia D’Or (Brasil e América Latina).
+- 2019 – 2023: Design Lead de UX no Colletivo Design, V4 Company (São Paulo).
+- 2011 – 2019: designer cofundadora da Kola, um negócio de design (São Paulo).
+- 2000 – 2011: designer UX/UI em agências (iG, Wunderman, McCann, Leo Burnett, Machinas), em São Paulo e Barcelona.
 
-- [Início](https://elirocha.com.br/): proposta de valor, cases, como eu lidero, linha do tempo e contato
-- [Faturamento hospitalar com IA](https://elirocha.com.br/faturamento-hospitalar-ia.html): Como o design deu visibilidade ao sistema de faturamento hospitalar no Brasil e ajudou a decidir onde a IA deveria atuar. Case de Elisa Rocha.
-- [Kola: de e-commerce a brand experience](https://elirocha.com.br/kola-brand-experience.html): Como a Kola, cofundada por Elisa Rocha em 2011, reduziu a dependência de uma única fonte de receita e virou um negócio B2B de brand experience.
-- [De identificar pacientes a captá-los](https://elirocha.com.br/captacao-pacientes-ia.html): Como o design transformou pesquisa em prioridades e ajudou um produto de IA para a saúde a reverter um risco de churn. Case de Elisa Rocha.
-- [Da campanha ao engajamento contínuo](https://elirocha.com.br/engajamento-continuo.html): Pesquisa, análise e service design para traduzir um modelo de relacionamento contínuo em jornadas, blueprint e protótipo. Case de Elisa Rocha.
-- [Onde o lojista do atacado perde venda](https://elirocha.com.br/discovery-atacado-moda.html): Discovery com IA para uma plataforma do atacado de moda: seis hipóteses testáveis e regras de decisão escritas antes do experimento. Case de Elisa Rocha.
-- [Um site para três públicos](https://elirocha.com.br/site-rede-oncologia.html): Pesquisa com pacientes e médicos para reorganizar o site de uma rede de oncologia por público: pacientes, médicos e a própria rede. Case de Elisa Rocha.
-- [Quando a internet era um grande mato](https://elirocha.com.br/hpg-inclusao-digital.html): Como o hpG, nos anos 2000, ajudou pessoas sem conhecimento técnico a publicar a própria página com um assistente e templates. Case de Elisa Rocha.
+## Como lidera
+
+- Liderança afetiva: segurança para o time testar, errar e aprender enquanto a IA muda a forma de pesquisar, desenhar e entregar.
+- Escuta: entender usuários, time, negócio e tecnologia antes de propor, com pesquisa e mapa de pessoas, jornadas e dados.
+- Estratégia: visão sistêmica e soluções práticas, centradas em pessoas e no negócio.
+- Orientada a dados: evidência antes de opinião; define o que medir antes do teste e deixa o resultado decidir o próximo passo.
+
+## Áreas
+
+Liderança e gestão de times de design, design de produto e de serviço, pesquisa e discovery, produtos de IA para a saúde, e-commerce e varejo.
+
+## Clientes e empresas
+
+Google, Grupo Pão de Açúcar, Publicis Groupe, EDP, Saint-Gobain, Wunderman Thompson, Oncologia D’Or, Oikos, Colletivo Design. Os estudos de caso detalhados estão em preparação.
+
+## Página
+
+- [Início](https://elirocha.com.br/): proposta de valor, projetos, como eu lidero, trajetória e contato
+- [Home, English](https://elirocha.com.br/en/): the same page in English
 
 ## Contato
 
 - LinkedIn: https://www.linkedin.com/in/elisarocha/
-- Formulário e WhatsApp: seção "Fale comigo" em https://elirocha.com.br/
+- WhatsApp e formulário: seção "Fale comigo" em https://elirocha.com.br/
