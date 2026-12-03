@@ -29,6 +29,7 @@ Google, Grupo Pão de Açúcar, Publicis Groupe, EDP, Saint-Gobain, Wunderman Th
 
 - [Início](https://elirocha.com.br/): proposta de valor, projetos, como eu lidero, trajetória e contato
 - [Home, English](https://elirocha.com.br/en/): the same page in English
+- [Faturamento hospitalar com IA](https://elirocha.com.br/faturamento-hospitalar-ia.html): Como o design deu visibilidade ao sistema de faturamento hospitalar no Brasil e ajudou a decidir onde a IA deveria atuar. Case de Elisa Rocha.
 
 ## Contato
 
