@@ -136,4 +136,4 @@ main a[href*="linkedin.com"][style*="margin-top: 28px"]{min-height:44px;margin-t
 @media (max-width: 820px){.er-lang a{color:#FFFFFF!important;opacity:.7!important;justify-content:flex-start!important}}
 .er-lang a{display:inline-flex;align-items:center;min-height:44px;min-width:32px;justify-content:center}
 
-@media (min-width:821px){.rcm-sec>div[style*="grid-column: 1 / -1"]{width:60%;justify-self:end}}
+@media (min-width:821px){.rcm-sec>div[style*="grid-column: 1 / -1"]{grid-column:2 / 3!important;width:100%}}
