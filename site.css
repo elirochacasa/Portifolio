@@ -137,3 +137,4 @@ main a[href*="linkedin.com"][style*="margin-top: 28px"]{min-height:44px;margin-t
 .er-lang a{display:inline-flex;align-items:center;min-height:44px;min-width:32px;justify-content:center}
 
 @media (min-width:821px){.rcm-sec>div[style*="grid-column: 1 / -1"]{grid-column:2 / 3!important;width:100%}}
+@media (min-width:821px){header .er-lang{padding:3px!important;gap:2px!important}header .er-lang>a,header .er-lang>span{min-height:0!important;min-width:0!important;display:inline-flex!important;align-items:center!important;padding:7px 12px!important;line-height:1!important;font-size:13px!important}header .er-lang>a:hover{color:#4A2245!important}}
