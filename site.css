@@ -5,7 +5,7 @@ a{color:inherit}a:hover{color:#FF5A1F}
 .er-marquee:hover .er-track{animation-play-state:paused}
 @keyframes er-marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.er-track{animation:none}}
-.er-lr{position:absolute;opacity:0;pointer-events:none}.er-slides{transition:transform .5s ease}#er-lead2:checked~div .er-slides{transform:translateX(-100%)}#er-lead3:checked~div .er-slides{transform:translateX(-200%)}#er-lead4:checked~div .er-slides{transform:translateX(-300%)}#er-lead1:checked~div .er-dot1,#er-lead2:checked~div .er-dot2,#er-lead3:checked~div .er-dot3,#er-lead4:checked~div .er-dot4{background-color:#4A2245!important}@media (prefers-reduced-motion:reduce){.er-slides{transition:none}}
+.er-lr{position:fixed;top:50%;left:50%;opacity:0;pointer-events:none}.er-slides{transition:transform .5s ease}#er-lead2:checked~div .er-slides{transform:translateX(-100%)}#er-lead3:checked~div .er-slides{transform:translateX(-200%)}#er-lead4:checked~div .er-slides{transform:translateX(-300%)}#er-lead1:checked~div .er-dot1,#er-lead2:checked~div .er-dot2,#er-lead3:checked~div .er-dot3,#er-lead4:checked~div .er-dot4{background-color:#4A2245!important}@media (prefers-reduced-motion:reduce){.er-slides{transition:none}}
 html{scroll-padding-top:104px;-webkit-text-size-adjust:100%}
 img,video{max-width:100%}
 
@@ -139,3 +139,7 @@ main a[href*="linkedin.com"][style*="margin-top: 28px"]{min-height:44px;margin-t
 @media (min-width:821px){.rcm-sec>div[style*="grid-column: 1 / -1"]{grid-column:2 / 3!important;width:100%}}
 @media (min-width:821px){header .er-lang{padding:3px!important;gap:2px!important}header .er-lang>a,header .er-lang>span{min-height:0!important;min-width:0!important;display:inline-flex!important;align-items:center!important;padding:7px 12px!important;line-height:1!important;font-size:13px!important}header .er-lang>a:hover{color:#4A2245!important}}
 @media (max-width:820px){html{scroll-padding-top:96px}}.sv-d{scroll-margin-top:0!important}
+
+/* Projetos: a secao encosta no topo da tela (o cabecalho some ao rolar) */
+#work{scroll-margin-top:-104px!important}
+@media (max-width:820px){#work{scroll-margin-top:-96px!important}}
