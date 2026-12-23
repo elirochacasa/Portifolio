@@ -185,6 +185,13 @@ a{color:inherit}a:hover{color:#FF5A1F}
 @keyframes on-pan{from{transform:translateX(0)}to{transform:translateX(calc(-100% + 100cqw))}}
 @media (max-width:820px),(prefers-reduced-motion:reduce){.on-p{overflow-x:auto;-webkit-overflow-scrolling:touch}.on-p>img{animation:none}}
 @media (max-width:820px){.on-pm>img{height:480px}.on-ps>img{height:200px}}
+
+/* celular: linha embaixo dos carrosseis, igual ao desktop */
+@media (max-width:820px){
+.wc .cc>.cc-w~div:not(#_){display:flex!important;margin-top:8px!important}
+.wc .cc .cc-b{min-height:32px;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+.wc .cc .cc-b>span{transition:background .25s ease}
+}
 </style>
 </head>
 <body>
@@ -266,5 +273,6 @@ a{color:inherit}a:hover{color:#FF5A1F}
  }
 })();
 </script>
+<script src="carrossel.js?v=20261223a" defer></script>
 </body>
 </html>
