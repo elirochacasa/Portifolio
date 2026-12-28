@@ -4,7 +4,7 @@
 
 ## Trajetória
 
-- 2026 – presente: consultora de UX e transformação digital na Publicis / Leo Burnett (São Paulo).
+- 2026: consultora de UX e transformação digital na Publicis / Leo Burnett (São Paulo).
 - 2023 – 2026: Design Lead em produtos de IA para a saúde, na Osigu, na NeuralMed e na Oncologia D’Or (Brasil e América Latina).
 - 2019 – 2023: Design Lead de UX no Colletivo Design, V4 Company (São Paulo).
 - 2011 – 2019: designer cofundadora da Kola, um negócio de design (São Paulo).
@@ -23,13 +23,18 @@ Liderança e gestão de times de design, design de produto e de serviço, pesqui
 
 ## Clientes e empresas
 
-Google, Grupo Pão de Açúcar, Publicis Groupe, EDP, Saint-Gobain, Wunderman Thompson, Oncologia D’Or, Oikos, Colletivo Design. Os estudos de caso detalhados estão em preparação.
+Google, Grupo Pão de Açúcar, Publicis Groupe, EDP, Saint-Gobain, Wunderman Thompson, Oncologia D’Or, Oikos, Colletivo Design.
 
-## Página
+## Páginas
 
 - [Início](https://elirocha.com.br/): proposta de valor, projetos, como eu lidero, trajetória e contato
 - [Home, English](https://elirocha.com.br/en/): the same page in English
-- [Faturamento hospitalar com IA](https://elirocha.com.br/faturamento-hospitalar-ia.html): Como o design deu visibilidade ao sistema de faturamento hospitalar no Brasil e ajudou a decidir onde a IA deveria atuar. Case de Elisa Rocha.
+- [Sobre](https://elirocha.com.br/sobre.html): trajetória, formação e jeito de trabalhar
+- [Engajamento contínuo (2026)](https://elirocha.com.br/engajamento-continuo.html): design de serviço que conectou consumidor, varejista e vendedor numa jornada só, para um modelo global de engajamento funcionar numa multinacional de alimentos e bebidas.
+- [Faturamento hospitalar com IA (2025)](https://elirocha.com.br/faturamento-hospitalar-ia.html): como o design deu visibilidade ao sistema de faturamento hospitalar no Brasil e ajudou a decidir onde a IA deveria atuar.
+- [Captação de pacientes (2023)](https://elirocha.com.br/captacao-pacientes-ia.html): como levei a gestão do cuidado para dentro de um produto de IA para a saúde.
+- [Oncologia D’Or (2022)](https://elirocha.com.br/discovery-oncologia.html): pesquisa que reorganizou a plataforma de uma rede de oncologia por público.
+- [Design de negócio (2011–2019)](https://elirocha.com.br/design-de-negocio.html): negócio de design que cofundei, com design de serviço e produto.
 
 ## Contato
 
